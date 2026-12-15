@@ -1,6 +1,6 @@
 {
   "name": "@pr0ger/vite-plugin-tailscale-funnel",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Vite plugin that starts Tailscale Funnel or Serve when the dev server starts",
   "type": "module",
   "main": "./dist/index.cjs",

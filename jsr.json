@@ -1,6 +1,6 @@
 {
   "name": "@pr0ger/vite-plugin-tailscale-funnel",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "exports": "./src/index.ts",
   "imports": {
     "vite": "npm:vite@^8.4.4",
