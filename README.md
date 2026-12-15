@@ -74,6 +74,7 @@ tailscaleFunnel({
 
 ## Requirements
 
+- Use Vite 8.3.7 or later, 8.2.x starting at 8.2.5, or 8.1.x starting at 8.1.7. Check your app’s Vite version before exposing the dev server ([security advisory](https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7)).
 - [Tailscale](https://tailscale.com/) must be installed and running
 - For Funnel mode: Funnel must be enabled on your tailnet
 

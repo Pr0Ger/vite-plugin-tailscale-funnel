@@ -3,7 +3,7 @@
   "version": "0.1.2",
   "exports": "./src/index.ts",
   "imports": {
-    "vite": "npm:vite@^6.0.0",
+    "vite": "npm:vite@^8.4.4",
     "picocolors": "npm:picocolors@^1.0.0"
   },
   "publish": {
